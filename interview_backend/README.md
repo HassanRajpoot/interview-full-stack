@@ -28,9 +28,9 @@ Backend API for the Billing & Time Tracking System. Uses PostgreSQL (Supabase), 
    Example:
 
    ```env
-   DATABASE_URL=postgresql://postgres.xxx:password@aws-1-ap-northeast-1.pooler.supabase.com:6543/postgres?pgbouncer=true
-   DJANGO_SECRET_KEY=your-secret-key
-   CORS_ORIGINS=http://localhost:3000,http://127.0.0.1:3000
+   DATABASE_URL=
+   DJANGO_SECRET_KEY=
+   CORS_ORIGINS=
    ```
 
    **Note:** If migrations fail with Supabase pooler (e.g. pgbouncer), use the **direct** connection URL (port `5432`) for running migrations, then switch back to the pooler URL for the app.
